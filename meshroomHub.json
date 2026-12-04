@@ -32,11 +32,11 @@
             "name": "mrLedGetter",
             "url": "https://github.com/meshroomHub/mrLedGetter",
             "versions": [
+                "v1.0.5",
                 "v1.0.4",
                 "v1.0.3",
                 "v1.0.2",
-                "v1.0.1",
-                "v1.0.0"
+                "v1.0.1"
             ],
             "publisher": "meshroomHub",
             "description": "Meshroom plugin for LED-getter self-calibrated near-light photometric stereo",
@@ -51,11 +51,11 @@
             "name": "mrLINOUniPS",
             "url": "https://github.com/meshroomHub/mrLINOUniPS",
             "versions": [
+                "v2.0.8",
                 "v2.0.7",
                 "v2.0.6",
                 "v2.0.5",
-                "v2.0.4",
-                "v2.0.3"
+                "v2.0.4"
             ],
             "publisher": "meshroomHub",
             "description": "Meshroom plugin for LINO universal photometric stereo.",
@@ -119,11 +119,11 @@
             "name": "mrRNbNeuS2",
             "url": "https://github.com/meshroomHub/mrRNbNeuS2",
             "versions": [
+                "v1.1.6",
                 "v1.1.5",
                 "v1.1.4",
                 "v1.1.3",
-                "v1.1.2",
-                "v1.1.1"
+                "v1.1.2"
             ],
             "publisher": "meshroomHub",
             "description": "Meshroom plugin for RNb-NeuS2 neural surface reconstruction from normal and reflectance maps.",
@@ -138,11 +138,11 @@
             "name": "mrSDMUniPS",
             "url": "https://github.com/meshroomHub/mrSDMUniPS",
             "versions": [
+                "v2.0.7",
                 "v2.0.6",
                 "v2.0.5",
                 "v2.0.4",
-                "v2.0.3",
-                "v2.0.2"
+                "v2.0.3"
             ],
             "publisher": "meshroomHub",
             "description": "Meshroom plugin for SDM-UniPS universal photometric stereo.",
@@ -173,11 +173,11 @@
             "name": "mrUniMSPS",
             "url": "https://github.com/meshroomHub/mrUniMSPS",
             "versions": [
+                "v2.0.7",
                 "v2.0.6",
                 "v2.0.5",
                 "v2.0.4",
-                "v2.0.3",
-                "v2.0.2"
+                "v2.0.3"
             ],
             "publisher": "meshroomHub",
             "description": "Meshroom plugin for Uni-MS-PS universal photometric stereo.",
