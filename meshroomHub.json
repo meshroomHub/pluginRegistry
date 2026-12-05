@@ -64,7 +64,7 @@
             ],
             "requirements": "Nvidia GPU with a driver supporting CUDA 12.8 (R570 or newer), Ampere or newer (compute capability >= 8.0, for bfloat16).",
             "license": "MPL-2.0",
-            "sizeMB": 1
+            "sizeMB": 2
         },
         {
             "name": "mrMicMac",
