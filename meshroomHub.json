@@ -5,16 +5,6 @@
     "fileUrl": "https://raw.githubusercontent.com/meshroomHub/pluginRegistry/HEAD/meshroomHub.json",
     "entries": [
         {
-            "name": "mrDepthEstimation",
-            "url": "https://github.com/meshroomHub/mrDepthEstimation",
-            "versions": [
-                "main+02d976e"
-            ],
-            "publisher": "meshroomHub",
-            "description": "Custom Python nodes dedicated to Depth Estimation for Meshroom",
-            "sizeMB": 1
-        },
-        {
             "name": "mrEngravingSeg",
             "url": "https://github.com/meshroomHub/mrEngravingSeg",
             "versions": [
