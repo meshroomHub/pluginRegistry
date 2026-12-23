@@ -125,6 +125,20 @@
             "sizeMB": 1
         },
         {
+            "name": "mrRomatch",
+            "url": "https://github.com/meshroomHub/mrRomatch",
+            "versions": [
+                "2.2.0",
+                "2.1.0",
+                "2.0",
+                "1.0"
+            ],
+            "publisher": "meshroomHub",
+            "description": "Meshroom plugin using RoMa v2 (romatch) to extract and match features.",
+            "requirements": "Nvidia GPU with a driver supporting CUDA 13 (>= 580). AliceVision Python bindings (pyalicevision).",
+            "sizeMB": 1
+        },
+        {
             "name": "mrSDMUniPS",
             "url": "https://github.com/meshroomHub/mrSDMUniPS",
             "versions": [
