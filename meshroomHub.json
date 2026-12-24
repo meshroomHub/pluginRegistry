@@ -161,15 +161,15 @@
             "name": "mrSegmentation",
             "url": "https://github.com/meshroomHub/mrSegmentation",
             "versions": [
+                "1.7.2",
                 "1.7.1",
                 "v1.7.0",
                 "v1.6.0",
-                "v1.5.6",
-                "v1.5.5"
+                "v1.5.6"
             ],
             "publisher": "meshroomHub",
             "description": "Segmentation and matting nodes for Meshroom.",
-            "requirements": "Nvidia GPU with CUDA >= 12.4. AliceVision Python bindings with pyalicevision.parallelization (AliceVision develop from 2026.02).",
+            "requirements": "Nvidia GPU of the Turing generation (RTX 20 / GTX 16) or newer, with CUDA >= 12.8 (driver 570+); see README for older GPUs. AliceVision Python bindings with pyalicevision.parallelization (AliceVision develop from 2026.02).",
             "license": "MPL-2.0",
             "sizeMB": 1
         },
