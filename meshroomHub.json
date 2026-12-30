@@ -19,6 +19,23 @@
             "sizeMB": 1
         },
         {
+            "name": "mrGSplat",
+            "url": "https://github.com/meshroomHub/mrGSplat",
+            "versions": [
+                "1.2.1",
+                "1.2.0",
+                "v1.1.0",
+                "1.0"
+            ],
+            "publisher": "meshroomHub",
+            "description": "Meshroom nodes for Gaussian Splatting, using GSplat.",
+            "authors": [
+                "Meshroom Team"
+            ],
+            "requirements": "AliceVision Python bindings (pyalicevision), NVIDIA GPU with CUDA, CUDA toolkit (nvcc) matching the PyTorch version, C++ compiler supported by nvcc (e.g. GCC 14)",
+            "sizeMB": 1
+        },
+        {
             "name": "mrLedGetter",
             "url": "https://github.com/meshroomHub/mrLedGetter",
             "versions": [
