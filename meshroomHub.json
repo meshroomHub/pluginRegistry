@@ -211,6 +211,23 @@
             "sizeMB": 1
         },
         {
+            "name": "mrVideoUtils",
+            "url": "https://github.com/meshroomHub/mrVideoUtils",
+            "versions": [
+                "1.1.1",
+                "1.1.0",
+                "1.0.1",
+                "1.0"
+            ],
+            "publisher": "meshroomHub",
+            "description": "Video creation and manipulation nodes for Meshroom, using FFmpeg.",
+            "authors": [
+                "Meshroom Team"
+            ],
+            "requirements": "AliceVision Python bindings (pyalicevision), included in the Meshroom releases, for GenerateVideoFromSfM only.",
+            "sizeMB": 1
+        },
+        {
             "name": "pyalicevisionlib",
             "url": "https://github.com/meshroomHub/pyalicevisionlib",
             "versions": [
