@@ -22,6 +22,7 @@
             "name": "mrGSplat",
             "url": "https://github.com/meshroomHub/mrGSplat",
             "versions": [
+                "1.2.1",
                 "1.2.0",
                 "v1.1.0",
                 "1.0"
@@ -113,7 +114,7 @@
             "name": "mrPhotometricStereo",
             "url": "https://github.com/meshroomHub/mrPhotometricStereoClassic",
             "versions": [
-                "main+bb95596"
+                "main+6cd5a3a"
             ],
             "publisher": "meshroomHub",
             "description": "Photometric stereo implemented in Python with Halide: normal and albedo maps from images lit by known directional lights.",
