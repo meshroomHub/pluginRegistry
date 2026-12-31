@@ -114,7 +114,7 @@
             "name": "mrPhotometricStereo",
             "url": "https://github.com/meshroomHub/mrPhotometricStereoClassic",
             "versions": [
-                "main+6cd5a3a"
+                "0.1.0"
             ],
             "publisher": "meshroomHub",
             "description": "Photometric stereo implemented in Python with Halide: normal and albedo maps from images lit by known directional lights.",
