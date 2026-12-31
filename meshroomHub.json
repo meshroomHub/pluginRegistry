@@ -32,7 +32,7 @@
             "authors": [
                 "Meshroom Team"
             ],
-            "requirements": "AliceVision Python bindings (pyalicevision), NVIDIA GPU with CUDA, CUDA toolkit (nvcc) matching the PyTorch version, C++ compiler supported by nvcc (e.g. GCC 14)",
+            "requirements": "AliceVision Python bindings (pyalicevision), NVIDIA GPU with CUDA. On Linux only: CUDA toolkit (nvcc) matching the PyTorch version, C++ compiler supported by nvcc (e.g. GCC 14)",
             "sizeMB": 1
         },
         {
