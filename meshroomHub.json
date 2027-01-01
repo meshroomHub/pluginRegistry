@@ -118,7 +118,10 @@
             ],
             "publisher": "meshroomHub",
             "description": "Photometric stereo implemented in Python with Halide: normal and albedo maps from images lit by known directional lights.",
-            "requirements": "AliceVision Python bindings (pyalicevision), Halide Python bindings, OpenImageIO Python bindings",
+            "authors": [
+                "Meshroom Team"
+            ],
+            "requirements": "AliceVision with its Python bindings (pyalicevision and OpenImageIO). Optional, for the sphere detection on GPU: NVIDIA GPU with a driver supporting CUDA 13 (>= 580).",
             "license": "MPL-2.0",
             "sizeMB": 1
         },
